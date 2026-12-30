@@ -45,7 +45,7 @@ npm run build      # static site in out/
 
 ## Sources and limits
 
-- We found no single official MCA list of CIN codes. The tables follow
+- I found no single official MCA list of CIN codes. The tables follow
   [FalconEbiz's guide](https://www.falconebiz.com/blogs/cin-number-meaning-format-and-state-codes-explained.html).
 - `WR` (Kolkata II) is marked `unconfirmed`: we found no issued CIN that uses it.
 - A valid format does not prove that a company exists or is active.
